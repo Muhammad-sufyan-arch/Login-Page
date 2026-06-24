@@ -1,0 +1,105 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: rgba(112, 43, 191, 0.628);
+}
+
+.container {
+    height: 89vh;
+    width: 45vw;
+    /* border: 3px solid #1a414e; */
+    border-radius: 7px;
+    color: white;
+    position: relative;
+    left: 23rem;
+    top: 2.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.img {
+    height: 100%;
+    width: 50%;
+}
+
+.img img {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    right: 0rem;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.form {
+    background-color: aquamarine;
+    color: black;
+    height: 100%;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    right: 0rem;
+    top: 0rem;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+form {
+    position: relative;
+    left: 1rem;
+}
+
+.main {
+    color: #1b121b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    top: 0.6rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 80%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ae5656;
+    margin: 7px;
+}
+
+input[type="checkbox"] {
+    margin-top: 1rem;
+}
+
+.check {
+    position: relative;
+    left: 1.2rem;
+    bottom: 1.24rem;
+    font-family: sans-serif;
+}
+
+.check a {
+    color: rgba(5, 23, 78, 0.817);
+    font-weight: bolder;
+    font-size: 15px;
+}
+
+
+input[type="submit"] {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1d199bd4;
+    width: 40%;
+    color: #fdf0f0;
+    cursor: pointer;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+
+input[type="submit"]:hover {
+    background-color: #787676;
+}
